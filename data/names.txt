@@ -1,0 +1,8 @@
+[human],
+William,Edward,Henry,Arthur,
+[elf],
+Lareth,Eldrin,Faelar,
+[beastman],
+Garr,Roka,Misha,
+[ratman],
+zigzig,gisgis,zipzip,thips,thyth
